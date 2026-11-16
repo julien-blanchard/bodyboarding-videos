@@ -45,7 +45,7 @@ const data_as_json = [
 				"5",
 				"Lanson Ronquilio",
 				"This Thing",
-				"Back in the World",
+				"Back In The World",
 				"https://www.discogs.com/release/27405990-This-Thing-Upon-Us",
 				"Contact me\r"
 			],
@@ -53,7 +53,7 @@ const data_as_json = [
 				"6",
 				"Bust The Move",
 				"Massappeal",
-				"Push the sun down",
+				"Push The Sun Down",
 				"https://www.discogs.com/master/290440-Massappeal-The-Mechanic",
 				"https://www.youtube.com/watch?v=PTB7seVmwls\r"
 			],
@@ -61,7 +61,7 @@ const data_as_json = [
 				"7",
 				"Various",
 				"Massappeal",
-				"Push the sun down part II",
+				"Push The Sun Down Part II",
 				"https://www.discogs.com/master/290440-Massappeal-The-Mechanic",
 				"https://www.youtube.com/watch?v=PTB7seVmwls\r"
 			],
@@ -93,7 +93,7 @@ const data_as_json = [
 				"11",
 				"Eppo",
 				"Cartoon Horrors",
-				"Something to Say",
+				"Something To Say",
 				"??",
 				"Contact me\r"
 			]
@@ -137,7 +137,7 @@ const data_as_json = [
 				"4",
 				"Tamega",
 				"Bloodshot",
-				"Memories of you",
+				"Memories Of You",
 				"??",
 				"??\r"
 			],
@@ -169,7 +169,7 @@ const data_as_json = [
 				"8",
 				"Nugget",
 				"Front End Loader",
-				"Weak as Piss",
+				"Weak As Piss",
 				"https://www.discogs.com/master/659125-Front-End-Loader-Front-End-Loader",
 				"https://www.youtube.com/watch?v=JT9kpziT-lw\r"
 			],
@@ -229,7 +229,7 @@ const data_as_json = [
 				"2",
 				"At Home with Eppo",
 				"Screaming Tribesmen",
-				"Always be there",
+				"Always Be There",
 				"https://www.discogs.com/master/383557-The-Screaming-Tribesmen-Formaldehyde",
 				"https://www.youtube.com/watch?v=X9x1Hgyv6S0\r"
 			],
@@ -361,7 +361,7 @@ const data_as_json = [
 				"5",
 				"Drill",
 				"Jasperstone",
-				"Don't want you around",
+				"Don't Want You Around",
 				"??",
 				"??\r"
 			],
@@ -377,7 +377,7 @@ const data_as_json = [
 				"7",
 				"Soul",
 				"This Thing",
-				"From the Heart",
+				"From The Heart",
 				"https://www.discogs.com/release/27405990-This-Thing-Upon-Us",
 				"Contact me\r"
 			],
@@ -445,7 +445,7 @@ const data_as_json = [
 				"3",
 				"Indo II",
 				"Frenzal Rhomb",
-				"Richer than you",
+				"Richer Than You",
 				"https://www.discogs.com/master/703577-Frenzal-Rhomb-Dick-Sandwich",
 				"https://www.youtube.com/watch?v=tGEcQzdcq-k\r"
 			],
@@ -461,7 +461,7 @@ const data_as_json = [
 				"5",
 				"Tropical Rush",
 				"Seaweed Goorillas",
-				"High and Mighty",
+				"High And Mighty",
 				"https://www.discogs.com/release/5765197-Seaweed-Goorillas-Seaweed-Goorillas",
 				"https://www.youtube.com/watch?v=gpjUGXHs3eM\r"
 			],
@@ -477,7 +477,7 @@ const data_as_json = [
 				"7",
 				"Victoria",
 				"Glass Onion",
-				"Feed the Creep",
+				"Feed The Creep",
 				"https://www.discogs.com/release/32801841-Glass-Onion-Feed-The-Creep",
 				"https://www.youtube.com/watch?v=ljXFu5IyofU\r"
 			],
@@ -517,7 +517,7 @@ const data_as_json = [
 				"12",
 				"Another Island",
 				"Seaweed Goorillas",
-				"Blood and Bone",
+				"Blood And Bone",
 				"https://www.discogs.com/release/5765197-Seaweed-Goorillas-Seaweed-Goorillas",
 				"https://www.youtube.com/watch?v=-ddydcATTDA\r"
 			],
@@ -677,7 +677,7 @@ const data_as_json = [
 				"3",
 				"Youth",
 				"Downtime",
-				"What is black",
+				"What Is Black",
 				"https://www.discogs.com/master/632956-Downtime-Lose-Yourself",
 				"https://www.youtube.com/watch?v=AJ0CHjbZfK0\r"
 			],
@@ -733,7 +733,7 @@ const data_as_json = [
 				"10",
 				"The Zone",
 				"Downtime",
-				"What does it mean?",
+				"What Does It Mean?",
 				"https://www.discogs.com/master/632956-Downtime-Lose-Yourself",
 				"https://www.youtube.com/watch?v=X-t-qdA9EEw\r"
 			],
@@ -841,7 +841,7 @@ const data_as_json = [
 				"10",
 				"Kainoa McGee",
 				"Storytime",
-				"Thor part II",
+				"Thor Part II",
 				"https://www.discogs.com/release/7302975-Storytime-The-Puzzleman",
 				"https://storytime1.bandcamp.com/track/thor\r"
 			],
@@ -865,7 +865,7 @@ const data_as_json = [
 				"13",
 				"Hawaiians",
 				"Grinspoon",
-				"More Than you Are",
+				"More Than You Are",
 				"https://www.discogs.com/master/1138194-Grinspoon-Grinspoon",
 				"https://www.youtube.com/watch?v=OuxW08YFz8Y\r"
 			],
@@ -941,7 +941,7 @@ const data_as_json = [
 				"5",
 				"Reunion Island",
 				"Millencolin",
-				"Take it or leave it",
+				"Take It Or Leave It",
 				"https://www.discogs.com/master/44111-Millencolin-Tiny-Tunes",
 				"https://www.youtube.com/watch?v=jDEki8Avrak\r"
 			],
@@ -981,7 +981,7 @@ const data_as_json = [
 				"10",
 				"GOB invades Portugal",
 				"No Fun At All",
-				"Talking to remind me",
+				"Talking To Remind Me",
 				"https://www.discogs.com/master/123993-No-Fun-At-All-Out-Of-Bounds",
 				"https://www.youtube.com/watch?v=LaDFNp7pZzg\r"
 			],
@@ -1013,7 +1013,7 @@ const data_as_json = [
 				"14",
 				"Mike VS Kyle",
 				"No Fun At All",
-				"I have seen",
+				"I Have Seen",
 				"https://www.discogs.com/master/123993-No-Fun-At-All-Out-Of-Bounds",
 				"https://www.youtube.com/watch?v=I7zKhPJ0Tnc\r"
 			],
@@ -1057,7 +1057,7 @@ const data_as_json = [
 				"3",
 				"Shark Island Story II",
 				"Lagwagon",
-				"Wind in your Sail",
+				"Wind In Your Sail",
 				"https://www.discogs.com/master/142199-Lagwagon-Lets-Talk-About-Leftovers",
 				"https://www.youtube.com/watch?v=0zEfN4jb0l4\r"
 			],
@@ -1089,7 +1089,7 @@ const data_as_json = [
 				"7",
 				"Young Ozzies",
 				"Mother Jones",
-				"Don't need a reason",
+				"Don't Need A Reason",
 				"??",
 				"https://www.youtube.com/watch?v=M3_4ci5n4rE\r"
 			],
@@ -1137,7 +1137,7 @@ const data_as_json = [
 				"13",
 				"??",
 				"Throwdown SCHC",
-				"Keep 'em guessing",
+				"Keep 'em Guessing",
 				"https://www.discogs.com/artist/4216220-Throwdown-SCHC",
 				"Contact me\r"
 			],
@@ -1165,7 +1165,7 @@ const data_as_json = [
 				"1",
 				"Opening",
 				"Throwdown SCHC",
-				"Free the use",
+				"Free The Use",
 				"https://www.discogs.com/artist/4216220-Throwdown-SCHC",
 				"Contact me\r"
 			],
@@ -1181,7 +1181,7 @@ const data_as_json = [
 				"3",
 				"??",
 				"Frenzal Rhomb",
-				"Ship of Beers",
+				"Ship Of Beers",
 				"https://www.discogs.com/master/325195-Frenzal-Rhomb-Meet-The-Family",
 				"https://www.youtube.com/watch?v=9nQ4Pt-sV0U\r"
 			],
@@ -1205,7 +1205,7 @@ const data_as_json = [
 				"6",
 				"Toby Player",
 				"Kurgan",
-				"Capacity to Feel",
+				"Capacity To Feel",
 				"https://www.discogs.com/release/12176070-Kurgan-Bizarre-Lasagna",
 				"https://www.youtube.com/watch?v=LfrNyOsXPzM\r"
 			],
@@ -1269,7 +1269,7 @@ const data_as_json = [
 				"14",
 				"Face Plant",
 				"Front End Loader",
-				"Time and Inclination",
+				"Time And Inclination",
 				"https://www.discogs.com/master/785151-Front-End-Loader-Last-Of-The-V8-Interceptors",
 				"https://www.youtube.com/watch?v=fiNlSDvMSDw\r"
 			],
@@ -1321,7 +1321,7 @@ const data_as_json = [
 				"3",
 				"Eppo",
 				"Pryme Moover",
-				"Can't wait",
+				"Can't Wait",
 				"??",
 				"??\r"
 			],
@@ -1353,7 +1353,7 @@ const data_as_json = [
 				"7",
 				"Heavy Water",
 				"Universal Workshop",
-				"What's so Funny",
+				"What's So Funny",
 				"https://www.discogs.com/release/10905661-Various-Filth-Compilation",
 				"https://www.youtube.com/watch?v=n3SD8pDxqls\r"
 			],
@@ -1385,7 +1385,7 @@ const data_as_json = [
 				"11",
 				"Peer Pressure",
 				"Jasperstone",
-				"I don't pay",
+				"I Don't Pay",
 				"??",
 				"??\r"
 			],
@@ -1469,7 +1469,7 @@ const data_as_json = [
 				"8",
 				"??",
 				"Pregnant Men",
-				"Party of the Year",
+				"Party Of The Year",
 				"https://www.discogs.com/release/4797114-Pregnant-Men-For-All-The-Wrong-Reasons",
 				"https://www.youtube.com/watch?v=0aNmpgz--4U\r"
 			],
@@ -2389,7 +2389,7 @@ const data_as_json = [
 				"4",
 				"??",
 				"Satanic Surfers",
-				"Waves of Blood",
+				"Waves Of Blood",
 				"https://www.discogs.com/release/1445740-Various-Epitone-Various-Swe-Skatecore",
 				"https://www.youtube.com/watch?v=wWyQzLS5tQU\r"
 			],
