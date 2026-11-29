@@ -1,6 +1,6 @@
 const data_as_json = [
 	{
-		"Title": "Underground Tapes II - Waves from Hell",
+		"Title": "Underground Tapes II - Waves From Hell",
 		"Tags": [
 			"All",
 			"Australia",
@@ -1292,7 +1292,7 @@ const data_as_json = [
 		]
 	},
 	{
-		"Title": "Eppo's Freak Show",
+		"Title": "Underground Tapes - Eppo's Freak Show",
 		"Tags": [
 			"All",
 			"Australia",
