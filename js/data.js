@@ -784,9 +784,9 @@ const data_as_json = [
 			[
 				"3",
 				"Intro",
-				"??",
-				"??",
-				"??",
+				"GT Stringer",
+				"Tsunami",
+				"https://www.discogs.com/release/19501282-GT-Stringer-Sand-Crack-The-Soundtrack",
 				"??\r"
 			],
 			[
@@ -1423,7 +1423,7 @@ const data_as_json = [
 				"Mumma Green",
 				"Barry",
 				"??",
-				"??\r"
+				"Contact me\r"
 			],
 			[
 				"3",
@@ -3912,6 +3912,178 @@ const data_as_json = [
 				"??",
 				"??",
 				"??\r"
+			]
+		]
+	},
+	{
+		"Title": "Crave The Cave",
+		"Tags": [
+			"All",
+			"USA",
+			"Various",
+			"Scott Carter",
+			"1998"
+		],
+		"Soundtrack": [
+			[
+				"1",
+				"Pit Bodyboard Magazine - Ad",
+				"Blenderhead",
+				"Spare Change",
+				"https://www.discogs.com/master/962484-Blenderhead-Prime-Candidate-For-Burnout",
+				"https://www.youtube.com/watch?v=mpek9lAlq_8\r"
+			],
+			[
+				"2",
+				"BSD - Ad",
+				"??",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"3",
+				"Extreme Fun - Ad",
+				"??",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"4",
+				"Gyroll - Ad",
+				"Shaheen",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"5",
+				"Opening",
+				"The Blamed",
+				"Just Because",
+				"https://www.discogs.com/master/639858-The-Blamed-Frail",
+				"https://www.youtube.com/watch?v=8b1-_DBsoSQ\r"
+			],
+			[
+				"6",
+				"??",
+				"Millencolin",
+				"Olympic",
+				"https://www.discogs.com/master/44117-Millencolin-Life-On-A-Plate",
+				"https://www.youtube.com/watch?v=RGJtmVpxKEI\r"
+			],
+			[
+				"7",
+				"??",
+				"Don't Know",
+				"Bad Cop",
+				"https://www.discogs.com/master/803266-Dont-Know-Coodly-P-Ramaswami-Memorial-Cheesecake",
+				"https://www.youtube.com/watch?v=EHYhbelOZ-o\r"
+			],
+			[
+				"8",
+				"??",
+				"MxPx",
+				"Walking Bye",
+				"https://www.discogs.com/master/516440-MxPx-Pokinatcha",
+				"https://www.youtube.com/watch?v=Y7uDglC4QN8\r"
+			],
+			[
+				"9",
+				"??",
+				"Millencolin",
+				"Dr. Jackall & Mr. Hide",
+				"https://www.discogs.com/master/44117-Millencolin-Life-On-A-Plate",
+				"https://www.youtube.com/watch?v=O1-d-DUEJMA\r"
+			],
+			[
+				"10",
+				"??",
+				"Shaheen",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"11",
+				"??",
+				"Millencolin",
+				"Bullion",
+				"https://www.discogs.com/master/44117-Millencolin-Life-On-A-Plate",
+				"https://www.youtube.com/watch?v=wSpIp5VvEZ4\r"
+			],
+			[
+				"12",
+				"??",
+				"The Humpers",
+				"Beyond Belief",
+				"https://www.discogs.com/master/110597-The-Humpers-Live-Forever-Or-Die-Trying",
+				"https://www.youtube.com/watch?v=zFMePTKfgj0\r"
+			],
+			[
+				"13",
+				"??",
+				"Don't Know",
+				"Josh's Ditty",
+				"https://www.discogs.com/master/803266-Dont-Know-Coodly-P-Ramaswami-Memorial-Cheesecake",
+				"https://www.youtube.com/watch?v=GI_vER9U-PQ\r"
+			],
+			[
+				"14",
+				"??",
+				"??",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"15",
+				"??",
+				"The Humpers",
+				"Migraine Shack",
+				"https://www.discogs.com/master/110597-The-Humpers-Live-Forever-Or-Die-Trying",
+				"https://www.youtube.com/watch?v=gorW9kAqI5o\r"
+			],
+			[
+				"16",
+				"??",
+				"Millencolin",
+				"Buzzer",
+				"https://www.discogs.com/master/44117-Millencolin-Life-On-A-Plate",
+				"https://www.youtube.com/watch?v=Qv80Ifq-ReY\r"
+			],
+			[
+				"17",
+				"??",
+				"Millencolin",
+				"In A Room",
+				"https://www.discogs.com/master/281953-Millencolin-The-Melancholy-Collection",
+				"https://www.youtube.com/watch?v=7wdA9Wxl5gw\r"
+			],
+			[
+				"18",
+				"??",
+				"Shaheen",
+				"??",
+				"??",
+				"??\r"
+			],
+			[
+				"19",
+				"Henry Long",
+				"Deconstruction",
+				"Wait For History",
+				"https://www.discogs.com/master/175834-Deconstruction-Deconstruction",
+				"https://www.youtube.com/watch?v=1kMLKbWqomU\r"
+			],
+			[
+				"20",
+				"Credits",
+				"Deconstruction",
+				"Son",
+				"https://www.discogs.com/master/175834-Deconstruction-Deconstruction",
+				"https://www.youtube.com/watch?v=An1a3fe8-uo\r"
 			]
 		]
 	},
