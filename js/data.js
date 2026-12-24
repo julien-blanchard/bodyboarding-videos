@@ -787,7 +787,7 @@ const data_as_json = [
 				"GT Stringer",
 				"Tsunami",
 				"https://www.discogs.com/release/19501282-GT-Stringer-Sand-Crack-The-Soundtrack",
-				"??\r"
+				"Contact me\r"
 			],
 			[
 				"4",
